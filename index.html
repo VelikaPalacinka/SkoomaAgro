@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SKOOMA AGRO – poljoprivredni obrt iz Strušca, Grad Popovača. Uzgoj zelene salate, rikole, špinata, matovilca i blitve.">
+  <meta name="theme-color" content="#29452f">
+  <title>SKOOMA AGRO | Lisnato povrće iz Strušca</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    :root {
+      --forest:#29452f; --leaf:#63814f; --sage:#dfe8d5;
+      --cream:#f7f5ed; --paper:#fffdf8; --ink:#29352b;
+      --muted:#667166; --line:#e4e6dc; --rust:#a56843;
+      --serif:Georgia,"Times New Roman",serif;
+      --sans:Arial,Helvetica,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.6}
+    a{color:inherit}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .sans{font-family:var(--sans)}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand img{width:54px;height:54px}
+    .brand-name{display:block;color:var(--forest);font:800 19px var(--sans);letter-spacing:2px;line-height:1.15}
+    .brand-sub{display:block;margin-top:5px;color:var(--muted);font:10px var(--sans);letter-spacing:1.65px}
+    nav{display:flex;align-items:center;gap:27px;font:13px var(--sans)}
+    nav a{text-decoration:none;color:#465448}
+    nav a:hover{color:var(--rust)}
+    .nav-cta,.btn{display:inline-block;text-decoration:none;border-radius:3px;font:700 13px var(--sans);transition:.2s}
+    .nav-cta{padding:11px 16px;background:var(--forest);color:#fff}
+    .hero{background:var(--cream);border-bottom:1px solid var(--line);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center;padding:76px 0}
+    .eyebrow{color:var(--rust);font:700 11px var(--sans);letter-spacing:2.4px;text-transform:uppercase}
+    h1{margin:18px 0 22px;color:var(--forest);font-size:clamp(43px,5.4vw,69px);font-weight:500;line-height:1.03;letter-spacing:-1.8px}
+    h1 em{color:var(--leaf);font-weight:400}
+    .lead{max-width:530px;margin:0 0 29px;color:#59665a;font-size:19px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{padding:14px 21px}
+    .btn-primary{background:var(--forest);color:white}
+    .btn-primary:hover,.nav-cta:hover{background:#1d3524;transform:translateY(-1px)}
+    .btn-outline{border:1px solid #aeb8a9;color:var(--forest)}
+    .hero-art{position:relative;min-height:420px;display:grid;place-items:center;overflow:hidden;border-radius:48% 48% 4px 4px;background:#dfe8d5}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;width:82%;height:82%;border:1px solid #29452f2a;border-radius:50%}
+    .hero-art:after{width:65%;height:65%}
+    .hero-art svg{position:relative;z-index:1;width:min(78%,300px);height:auto}
+    .art-label{position:absolute;right:12px;bottom:20px;z-index:2;padding:13px 17px;background:var(--paper);box-shadow:0 8px 24px #29452f18;color:var(--forest);font-size:14px}
+    section{padding:82px 0}
+    .section-head{max-width:660px;margin-bottom:38px}
+    h2{margin:12px 0 14px;color:var(--forest);font-size:clamp(32px,4vw,45px);font-weight:500;line-height:1.12}
+    .section-head p{margin:0;color:var(--muted);font-size:17px}
+    .product-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+    .product{min-height:190px;padding:23px 17px 20px;background:var(--cream);border:1px solid var(--line)}
+    .product-icon{width:58px;height:58px;display:grid;place-items:center;margin-bottom:18px;border-radius:50%;background:var(--sage)}
+    .product-icon svg{width:34px;height:34px}
+    .product h3{margin:0 0 6px;color:var(--forest);font-size:20px;font-weight:500}
+    .product p{margin:0;color:var(--muted);font:12px/1.5 var(--sans)}
+    .story{background:var(--forest);color:#f8f6ec}
+    .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+    .story .eyebrow{color:#c9d6b9}
+    .story h2{color:#fffdf5}
+    .story p{color:#d8e1d3;font-size:17px}
+    .story-note{padding:9px 0 9px 25px;border-left:1px solid #9aaf8f;color:#e3eadc;font-size:21px;line-height:1.45}
+    .audience{background:#edf1e8}
+    .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .audience-card{padding:26px;background:var(--paper);border:1px solid var(--line)}
+    .audience-card span{color:var(--rust);font:700 11px var(--sans);letter-spacing:1.5px}
+    .audience-card h3{margin:10px 0 7px;color:var(--forest);font-size:23px;font-weight:500}
+    .audience-card p{margin:0;color:var(--muted);font-size:15px}
+    .contact{background:var(--cream)}
+    .contact-box{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:45px;background:var(--paper);border:1px solid var(--line)}
+    .contact-box h2{margin-top:8px}
+    .contact-intro{color:var(--muted);font-size:17px}
+    .contact-details{display:flex;flex-direction:column;justify-content:center;gap:22px}
+    .detail{padding-bottom:17px;border-bottom:1px solid var(--line)}
+    .detail small{display:block;margin-bottom:6px;color:var(--muted);font:700 10px var(--sans);letter-spacing:1.6px;text-transform:uppercase}
+    .detail a,.detail strong{color:var(--forest);font:18px var(--sans);text-decoration:none;overflow-wrap:anywhere}
+    footer{padding:27px 0;background:#203827;color:#d8e1d3;font:12px var(--sans)}
+    .footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    footer a{color:#fff;text-decoration:none}
+    @media(max-width:850px){
+      .hero-grid,.story-grid,.contact-box{grid-template-columns:1fr}
+      .hero-grid{gap:34px;padding:55px 0}
+      .hero-art{min-height:340px}
+      .product-grid{grid-template-columns:repeat(2,1fr)}
+      .story-grid{gap:25px}
+      .contact-box{gap:25px;padding:30px}
+    }
+    @media(max-width:620px){
+      .wrap{width:calc(100% - 30px)}
+      .nav{min-height:70px}
+      .brand img{width:47px;height:47px}
+      .brand-name{font-size:16px}
+      .brand-sub{font-size:9px;letter-spacing:1.2px}
+      nav{gap:10px}
+      nav a:not(.nav-cta){display:none}
+      .nav-cta{padding:10px 12px;font-size:11px}
+      section{padding:62px 0}
+      .product-grid,.audience-grid{grid-template-columns:1fr 1fr}
+      .product{padding:18px 13px}
+      .product h3{font-size:18px}
+      .story-note{font-size:18px}
+    }
+    @media(max-width:390px){.product-grid,.audience-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#pocetna" aria-label="SKOOMA AGRO – početna stranica">
+      <img src="logo.svg" alt="Logo SKOOMA AGRO">
+      <span><span class="brand-name">SKOOMA AGRO</span><span class="brand-sub">UZGOJ LISNATOG POVRĆA</span></span>
+    </a>
+    <nav aria-label="Glavna navigacija">
+      <a href="#proizvodi">Proizvodi</a><a href="#o-nama">O nama</a><a href="#suradnja">Suradnja</a>
+      <a class="nav-cta" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="pocetna">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Poljoprivredni obrt · Stružec</div>
+        <h1>Dobro iz zemlje.<br><em>Svježe na stol.</em></h1>
+        <p class="lead">SKOOMA AGRO bavi se uzgojem lisnatog povrća u Strušcu, na području Grada Popovače. Upoznajte našu ponudu i javite nam se za poslovnu suradnju.</p>
+        <div class="actions"><a class="btn btn-primary" href="#proizvodi">Pogledajte proizvode</a><a class="btn btn-outline" href="mailto:kontakt@skooma.eu">Pošaljite upit</a></div>
+      </div>
+      <div class="hero-art" aria-label="Stilizirani prikaz zelenog lisnatog povrća">
+        <svg viewBox="0 0 280 320" role="img" aria-label="Zeleni listovi">
+          <path d="M140 295C130 220 124 142 140 32" fill="none" stroke="#486c43" stroke-width="7" stroke-linecap="round"/>
+          <path d="M137 238C74 220 33 170 48 108c54 3 95 47 89 130Z" fill="#78965c" stroke="#486c43" stroke-width="3"/>
+          <path d="M136 238C111 190 86 151 52 116" fill="none" stroke="#dce8c9" stroke-width="3"/>
+          <path d="M143 197c59-20 92-72 76-129-51 9-83 55-76 129Z" fill="#557c49" stroke="#3d613b" stroke-width="3"/>
+          <path d="M145 194c22-45 45-83 70-118" fill="none" stroke="#dce8c9" stroke-width="3"/>
+          <path d="M137 154C85 133 68 87 88 43c42 16 63 59 49 111Z" fill="#91a96d" stroke="#557447" stroke-width="3"/>
+          <path d="M138 151c-12-40-27-74-47-102" fill="none" stroke="#e8efd9" stroke-width="3"/>
+          <path d="M143 270c46-14 68-49 61-89-40 7-64 39-61 89Z" fill="#66874f" stroke="#486c43" stroke-width="3"/>
+          <path d="M145 267c19-34 39-60 56-80" fill="none" stroke="#dce8c9" stroke-width="3"/>
+        </svg>
+        <div class="art-label">Uzgoj lisnatog povrća<br><strong>SKOOMA AGRO</strong></div>
+      </div>
+    </div>
+  </section>
+  <section id="proizvodi">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Što uzgajamo</div><h2>Naši proizvodi</h2><p>U ponudi imamo izbor lisnatog povrća za trgovine, restorane i veleprodajne kupce.</p></div>
+      <div class="product-grid">
+        <article class="product"><div class="product-icon"><img src="zSalata.svg" alt="zelena salata logo"></div><h3>Zelena salata</h3><p>Za svježe salate i svakodnevne obroke.</p></article>
+        <article class="product"><div class="product-icon"><img src="rikola.svg" alt="rikola logo"></div><h3>Rikola</h3><p>List prepoznatljivog, blago pikantnog okusa.</p></article>
+        <article class="product"><div class="product-icon"><img src="spinat.svg" alt="špinat logo"></div><h3>Špinat</h3><p>Svestrano lisnato povrće za razna jela.</p></article>
+        <article class="product"><div class="product-icon"><img src="matovilac.svg" alt="matovilac logo"></div><h3>Matovilac</h3><p>Nježni listovi za svježe salate.</p></article>
+        <article class="product"><div class="product-icon"><img src="blitva.svg" alt="blitva logo"></div><h3>Blitva</h3><p>Tradicionalni dio domaće kuhinje.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="story" id="o-nama">
+    <div class="wrap story-grid">
+      <div><div class="eyebrow">O nama</div><h2>Poljoprivreda s domaćim pristupom.</h2></div>
+      <div><p>SKOOMA AGRO je poljoprivredni obrt iz Strušca, na području Grada Popovače, usmjeren na uzgoj lisnatog povrća.</p><p>Naš asortiman obuhvaća zelenu salatu, rikolu, špinat, matovilac i blitvu. S kupcima želimo graditi jasnu i pouzdanu poslovnu suradnju.</p><div class="story-note">Od polja do kupca – jednostavno, jasno i s poštovanjem prema poljoprivredi.</div></div>
+    </div>
+  </section>
+  <section class="audience" id="suradnja">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Poslovna suradnja</div><h2>Za profesionalne kupce</h2><p>Otvoreni smo za upite i dogovore o suradnji s poslovnim kupcima.</p></div>
+      <div class="audience-grid">
+        <article class="audience-card"><span>01 / MALOPRODAJA</span><h3>Trgovine</h3><p>Za trgovine koje u svojoj ponudi žele imati lisnato povrće.</p></article>
+        <article class="audience-card"><span>02 / UGOSTITELJSTVO</span><h3>Restorani</h3><p>Za restorane i ugostitelje kojima su lisnate namirnice dio svakodnevne ponude.</p></article>
+        <article class="audience-card"><span>03 / DISTRIBUCIJA</span><h3>Veleprodaja</h3><p>Za veleprodajne partnere zainteresirane za razgovor o mogućnostima opskrbe.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="kontakt">
+    <div class="wrap contact-box">
+      <div><div class="eyebrow">Javite nam se</div><h2>Razgovarajmo o suradnji.</h2><p class="contact-intro">Za informacije o proizvodima i poslovne upite pošaljite nam poruku. Rado ćemo razgovarati o mogućnostima suradnje.</p><a class="btn btn-primary" href="mailto:kontakt@skooma.eu?subject=Upit%20za%20suradnju%20-%20SKOOMA%20AGRO">Pošaljite e-mail</a></div>
+      <div class="contact-details">
+        <div class="detail"><small>E-mail</small><a href="mailto:kontakt@skooma.eu">kontakt@skooma.eu</a></div>
+        <div class="detail"><small>Lokacija</small><strong>Stružec, Grad Popovača</strong></div>
+        <div class="detail"><small>Djelatnost</small><strong>Uzgoj lisnatog povrća</strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 SKOOMA AGRO. Sva prava pridržana.</span><span>Stružec · Grad Popovača · <a href="mailto:kontakt@skooma.eu">kontakt@skooma.eu</a></span></div></footer>
+</body>
+</html>

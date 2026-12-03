@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">SKOOMA AGRO</title>
+
+  <!-- Bijela okrugla pozadina -->
+  <circle cx="200" cy="200" r="190" fill="#FFFFFF" stroke="#31583B" stroke-width="4"/>
+
+  <!-- Simbol lista -->
+  <g fill="none" stroke="#31583B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 45 C157 45 125 79 125 121 C125 163 157 190 200 215 C243 190 275 163 275 121 C275 79 243 45 200 45Z"/>
+    <path d="M200 190 V67"/>
+    <path d="M200 125 C168 122 151 101 150 78 C178 81 194 99 200 125Z" fill="#6F965A"/>
+    <path d="M200 151 C232 148 249 127 250 104 C222 107 206 125 200 151Z" fill="#6F965A"/>
+    <path d="M200 215 C168 229 147 236 126 239"/>
+    <path d="M200 215 C232 229 253 236 274 239"/>
+  </g>
+
+  <!-- Dekorativne linije polja -->
+  <g fill="none" stroke="#A58A54" stroke-width="2.5">
+    <path d="M105 250 Q200 228 295 250"/>
+    <path d="M130 261 Q200 246 270 261"/>
+  </g>
+
+  <!-- Naziv -->
+  <text x="200" y="310"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="35"
+        font-weight="bold"
+        letter-spacing="1"
+        fill="#31583B">SKOOMA AGRO</text>
+</svg>

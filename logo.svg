@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="title">
+  <title id="title">SKOOMA AGRO</title>
+
+  <g fill="none" stroke="#31583B" stroke-width="3">
+    <path d="M320 18 C282 18 253 49 253 86 C253 123 282 148 320 168 C358 148 387 123 387 86 C387 49 358 18 320 18Z"/>
+    <path d="M320 141 V39"/>
+    <path d="M320 93 C294 91 280 74 279 56 C301 58 315 72 320 93Z" fill="#6F965A"/>
+    <path d="M320 113 C346 111 360 94 361 76 C339 78 325 92 320 113Z" fill="#6F965A"/>
+    <path d="M320 168 C286 183 259 190 229 193"/>
+    <path d="M320 168 C354 183 381 190 411 193"/>
+  </g>
+
+  <g fill="none" stroke="#A58A54" stroke-width="2">
+    <path d="M220 197 Q320 175 420 197"/>
+    <path d="M245 206 Q320 191 395 206"/>
+  </g>
+
+  <text x="320" y="258" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="46" font-weight="bold"
+        letter-spacing="2" fill="#31583B">
+    SKOOMA AGRO
+  </text>
+</svg>

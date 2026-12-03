@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <title>Zelena salata</title>
+
+  <ellipse cx="150" cy="260" rx="100" ry="15" fill="#DCE5D5"/>
+
+  <!-- Vanjski listovi -->
+  <g stroke="#31583B" stroke-width="3" stroke-linejoin="round">
+    <path d="M150 245 C91 250 40 211 54 151 C61 116 91 103 111 126 C112 76 147 55 171 91 C194 55 230 82 224 129 C260 112 277 151 253 194 C232 229 192 245 150 245Z" fill="#6F965A"/>
+    <path d="M150 240 C91 221 74 178 91 143 C105 116 128 126 139 157 C145 106 174 95 192 126 C208 153 193 207 150 240Z" fill="#8EAD65"/>
+    <path d="M150 235 C116 208 112 174 132 144 C148 120 175 130 182 158 C194 190 174 220 150 235Z" fill="#A9C878"/>
+    <path d="M150 226 C133 202 139 172 153 156 C168 142 184 158 180 181 C177 201 165 217 150 226Z" fill="#C5D991"/>
+  </g>
+
+  <!-- Žile listova -->
+  <g fill="none" stroke="#31583B" stroke-width="2" stroke-linecap="round" opacity=".8">
+    <path d="M150 238 Q91 192 66 153"/>
+    <path d="M150 238 Q100 160 110 127"/>
+    <path d="M150 238 Q155 133 171 93"/>
+    <path d="M150 238 Q207 158 224 130"/>
+    <path d="M150 238 Q239 188 253 194"/>
+    <path d="M150 228 Q117 178 132 145"/>
+    <path d="M150 228 Q190 174 182 158"/>
+  </g>
+</svg>
